@@ -252,6 +252,15 @@
   .ad-legenda{ font-weight:800; color:var(--azul-esc); margin:14px 0 2px; }
   .ad-obs{ font-size:13px; color:var(--cinza); margin:0; }
 
+  /* celular pequeno: cartão um pouco mais justo, para caber inteiro na tela com o botão de comprar */
+  @media (max-width:380px){
+    .plano{ padding:20px 16px; }
+    .plano li{ padding:5px 0 5px 26px; font-size:15.5px; }
+    .plano li::before{ top:4px; }
+    .preco-obs{ margin:4px 0 10px; }
+    .aulas{ margin-bottom:12px; }
+  }
+
   /* ===== telas maiores ===== */
   @media (min-width:640px){
     .btn{ display:inline-flex; width:auto; }
@@ -512,7 +521,6 @@
           <li>A casa de máquinas na prática, em 3D</li>
           <li>Manutenção padrão: a rotina de 15 min</li>
           <li>Segurança: bicho, criança e produtos</li>
-          <li>Tira-dúvidas por 1 ano</li>
         </ul>
         <details class="aulas"><summary>Ver os 13 módulos (42 aulas)</summary>
           <p class="ant">Os 5 do Resgate 24h, mais:</p>
@@ -668,6 +676,31 @@
     barra.classList.toggle('on', h.bottom < 0 && !vendoPlanos);
   };
   addEventListener('scroll', onScroll, { passive:true }); addEventListener('resize', onScroll); onScroll();
+
+  // botões que levam aos planos: param com o cartão inteiro na tela, do nome do plano até o botão de comprar
+  // (no celular, o cartão do recomendado; no computador, os 3 cartões lado a lado)
+  const alvoPlanos = () => {
+    const hd = document.querySelector('header');
+    const fixo = getComputedStyle(hd).position === 'sticky' ? hd.getBoundingClientRect().height : 0;
+    const y = el => el.getBoundingClientRect().top + scrollY;
+    const cartoes = [...document.querySelectorAll('.plano')];
+    const topos = cartoes.map(y), primeiro = Math.min(...topos);
+    const linha = cartoes.filter((c, i) => topos[i] < primeiro + 60);
+    const topo = primeiro - 22;  // inclui a fita "Recomendado"
+    const fundo = Math.max(...linha.map(c => c.querySelector('a.btn').getBoundingClientRect().bottom + scrollY)) + 12;
+    const titulo = y(document.querySelector('#planos h2')) - 14;
+    const livre = innerHeight - fixo;
+    if (fundo - titulo <= livre) return titulo - fixo;  // cabe até o título "Escolha seu plano"
+    if (fundo - topo <= livre) return topo - fixo;      // cabe o cartão inteiro
+    return fundo - innerHeight;                         // tela baixa: o botão de comprar fica na tela
+  };
+  const calma = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('a[href="#planos"]:not([data-checkout])').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    scrollTo({ top: alvoPlanos(), behavior: calma ? 'auto' : 'smooth' });
+    // se alguma imagem carregar no caminho e empurrar a página, acerta no fim
+    setTimeout(() => { const t = alvoPlanos(); if (Math.abs(t - scrollY) > 4) scrollTo({ top: t, behavior: calma ? 'auto' : 'smooth' }); }, 900);
+  }));
 
   // ===== piscina 2D =====
   const ESTADOS = {
