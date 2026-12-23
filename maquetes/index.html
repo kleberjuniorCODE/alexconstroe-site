@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<script>
+const PAGINA = {
+  nome:  '50 maquetes de papel',
+  preco: '27',
+  link:  '',
+  site:  'https://alexconstroe.com.br/maquetes',
+  pixel: false,
+  vende: { nome: 'AlexConstroe', contato: 'Direct do @alexconstroe no Instagram', cnpj: '', endereco: '' }
+};
+</script>
+<title>50 maquetes de papel para imprimir e montar</title>
+<meta name="description" content="Kit em PDF com 50 maquetes de papel para a escola: vulcão, sistema solar, corpo humano, bichos, biomas do Brasil e mais. Molde colorido e para pintar, com vídeo da montagem.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="50 maquetes de papel para imprimir e montar">
+<meta property="og:description" content="Arquivo em PDF, com molde colorido, molde para pintar e vídeo da montagem.">
+<link rel="canonical" href="https://alexconstroe.com.br/maquetes/">
+<meta property="og:url" content="https://alexconstroe.com.br/maquetes/">
+<meta property="og:image" content="https://alexconstroe.com.br/maquetes/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 24 13 6l9 18z' fill='%23e4572e'/%3E%3Cpath d='m15 24 6-10 7 10z' fill='%231f2a44'/%3E%3C/svg%3E">
+
+<style>
+@font-face{font-family:Nunito;src:url(img/nunito-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Nunito;src:url(img/nunito-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Nunito;src:url(img/nunito-900.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{--tinta:#1f2a44;--suave:#5a6377;--claro:#eef1f3;--linha:#e3e7ec;--botao:#e4572e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding:24px 0 110px;-webkit-text-size-adjust:100%}
+html:has(dialog[open]){overflow:hidden}
+body{font:600 18px/1.45 Nunito,"Trebuchet MS",sans-serif;color:var(--tinta);background:#fff}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-weight:900;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;text-align:center}
+h2{font-size:30px;margin-bottom:24px}
+ul{list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:4px;border-radius:6px}
+section{width:min(100% - 32px,1160px);margin:76px auto 0}
+
+.btn{display:flex;align-items:center;justify-content:center;min-height:62px;padding:8px 22px 10px;border-radius:16px;background:var(--botao);color:#fff;font-weight:900;font-size:20px;line-height:1.15;text-align:center;text-decoration:none}
+.btn:hover{background:#cf4822}
+.btn:active{transform:scale(.98)}
+.preco{font-weight:900;font-size:44px;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.preco small{font-size:.5em;letter-spacing:0;vertical-align:.12em}
+.compra{display:flex;align-items:center;justify-content:center;gap:16px}
+
+/* 1 · topo */
+.topo{padding-top:24px;text-align:center}
+.topo h1{padding:0 16px;font-size:clamp(33px,10.2vw,42px);line-height:1.02}
+.topo .grupo{margin-top:10px}
+.topo .grupo img{width:100%}
+.nota{color:var(--suave);font-size:17px}
+.topo .compra{margin:16px 16px 14px}
+.compra .btn,.barra .btn{flex:1;max-width:300px;padding-inline:8px;font-size:clamp(17px,5.1vw,20px);white-space:nowrap}
+.topo .linha{padding:0 20px;text-wrap:balance}
+
+/* vídeos: a imagem fica embaixo e o vídeo só a cobre quando está tocando de verdade */
+.filme{position:relative;display:grid;place-items:center;border-radius:16px;overflow:hidden;background:var(--claro);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.filme img,.filme video{grid-area:1/1;width:100%}
+.filme video{opacity:0}
+.filme.vivo video{opacity:1}
+.filme.parado::after{content:"";grid-area:1/1;z-index:1;width:76px;height:76px;border-radius:50%;background:#1f2a44d9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23fff'/%3E%3C/svg%3E") 50%/38px no-repeat}
+.principal{max-width:620px;margin:auto;border-radius:20px}
+
+/* as fotos: a grade anda de meia em meia coluna, para a que sobra no fim ficar no meio */
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 12px}
+.fotos li{grid-column:span 2;display:flex;flex-direction:column}
+.fotos .abre{grid-column:1/-1}
+.ver{display:flex;flex-direction:column;flex:1;text-decoration:none;cursor:zoom-in}
+.fotos span{margin-top:8px;padding:0 2px;font-weight:800;font-size:17px;line-height:1.2;text-align:center;text-wrap:balance}
+.fotos i{display:grid;place-items:center;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--claro)}
+.fotos i img{width:100%}
+.fotos .abre span{font-size:20px}
+.kit h3{margin:52px 0 16px;font-size:26px}
+.kit h2+h3{margin-top:0}
+.folhas img{width:100%;border:1px solid var(--linha);border-radius:6px}
+
+/* 5 · preço */
+.fim{text-align:center}
+.fim .preco{font-size:64px}
+.fim .btn{width:min(100%,380px);margin:20px auto 14px}
+
+/* 6 · dúvidas */
+.duvidas{max-width:680px}
+details{border-top:1px solid var(--linha)}
+details:last-of-type{border-bottom:1px solid var(--linha)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;padding:12px 4px;font-weight:800;font-size:20px;line-height:1.2;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(var(--tinta),var(--tinta)) 50%/100% 3px no-repeat,linear-gradient(var(--tinta),var(--tinta)) 50%/3px 100% no-repeat}
+details[open] summary::after{background-size:100% 3px,0 0}
+details p{padding:0 4px 22px;max-width:56ch;text-wrap:pretty}
+
+/* 7 · rodapé */
+footer{width:min(100% - 32px,680px);margin:72px auto 0;padding:26px 4px 130px;color:var(--suave);font-size:17px}
+footer dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+footer a{display:inline-block;margin-top:14px;padding:8px 0;color:var(--tinta)}
+.vazio{border-bottom:2px dashed currentColor}
+
+/* barra de baixo, aviso de teste e imagem grande */
+.barra{position:fixed;inset:auto 0 0;z-index:2;display:flex;align-items:center;justify-content:center;gap:16px;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px var(--linha),0 -10px 26px #1f2a4412;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.barra.vem{transform:none;visibility:visible}
+.barra .preco{font-size:34px}
+.barra .btn{min-height:54px}
+.aviso{position:fixed;inset:auto 16px 96px;z-index:3;max-width:430px;margin:auto;padding:14px 18px;border-radius:14px;background:var(--tinta);color:#fff;opacity:0;visibility:hidden;transition:.2s}
+.aviso.vem{opacity:1;visibility:visible}
+dialog:not([open]){display:none}
+dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;background:var(--claro);color:inherit;overflow:hidden}
+dialog header{position:absolute;inset:0 0 auto;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;background:#eef1f3f0}
+dialog h2{margin:0;font-size:22px;text-align:left}
+dialog button{flex:none;min-height:50px;padding:6px 20px 8px;border:0;border-radius:14px;background:var(--tinta);color:#fff;font:800 18px Nunito,sans-serif;cursor:pointer}
+.rola{height:100%;padding-top:70px;overflow:auto;overscroll-behavior:contain;display:grid}
+.rola img{margin:auto;width:min(100vw,(100vh - 90px)*var(--forma));width:min(100vw,(100dvh - 90px)*var(--forma));max-width:none;cursor:zoom-in}
+.rola.perto img{width:max(100vw,860px);cursor:zoom-out}
+
+@media (min-width:700px){
+  body{font-size:20px}
+  h2{font-size:44px;margin-bottom:34px}
+  section{margin-top:120px}
+  .topo{padding-top:36px}
+  .topo h1{font-size:clamp(40px,4.7vw,60px)}
+  .topo .grupo{margin-top:14px}
+  .topo .grupo img{width:auto;max-width:min(94vw,1240px);max-height:max(300px,calc(100vh - 330px));margin:auto}
+  .topo .compra{margin:20px 0 14px;gap:26px}
+  .compra .btn,.barra .btn{flex:none;max-width:none;padding-inline:34px}
+  .preco{font-size:56px}
+  .barra{gap:26px}
+  .fotos{gap:26px 20px}
+  .fotos span{font-size:19px}
+  .fotos .abre span{font-size:22px}
+  .fotos .abre i,.fotos .abre .filme{flex:1;aspect-ratio:auto}
+  .kit h3{font-size:34px;margin:84px 0 24px}
+  .fim .preco{font-size:84px}
+  summary{font-size:22px}
+  .rola.perto img{width:max(100vw,1200px)}
+}
+@media (max-width:699px){.kit li:last-child:nth-child(even){grid-column:2/span 2}}
+@media (min-width:700px) and (max-width:999px){
+  .kit .fotos{grid-template-columns:repeat(6,1fr)}
+  .kit .abre{grid-column:1/span 4;grid-row:1/span 2}
+  .kit li:last-child:nth-child(3n+4){grid-column:3/span 2}
+  .kit li:nth-last-child(2):nth-child(3n+4){grid-column:2/span 2}
+}
+@media (min-width:1000px){
+  .fotos{grid-template-columns:repeat(8,1fr)}
+  .kit .abre{grid-column:1/span 4;grid-row:1/span 2}
+  .kit li:last-child:nth-child(4){grid-column:6/span 2}
+  .kit li:last-child:nth-child(4n+6){grid-column:4/span 2}
+  .kit li:nth-last-child(2):nth-child(4n+6){grid-column:3/span 2}
+  .kit li:nth-last-child(3):nth-child(4n+6){grid-column:2/span 2}
+}
+@media (max-width:345px){.compra{flex-direction:column;gap:12px}.compra .btn{flex:none;width:100%;max-width:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <h1>50 maquetes de papel para imprimir e montar</h1>
+  <picture class="grupo" data-celular="dinossauros sistema-solar vulcao fundo-do-mar celula-animal ciclo-da-agua coracao amazonia" data-computador="dinossauros sistema-solar vulcao fundo-do-mar celula-animal ciclo-da-agua coracao amazonia hidreletrica">
+    <source media="(min-width:700px)" srcset="img/grupo.webp" width="2000" height="810">
+    <img src="img/grupo-celular.webp" width="1080" height="960" fetchpriority="high" alt="Maquetes de papel montadas: Mundo dos dinossauros, Sistema solar, Vulcão por dentro, Fundo do mar, Célula animal, Ciclo da água, Coração por dentro, Amazônia">
+  </picture>
+  <p class="nota">Imagens em 3D, feitas a partir do molde.</p>
+  <div class="compra"><p class="preco"><small>R$ </small>27</p><a class="btn" href="#">Quero as 50 maquetes</a></div>
+  <p class="linha">Para a escola, do 1º ao 9º ano. Arquivo em PDF: não chega pelo correio.</p>
+</header>
+
+<main>
+<section>
+  <h2>Cada uma tem o vídeo da montagem</h2>
+  <a class="filme principal" href="img/montagem-vulcao.mp4" aria-label="Vídeo da maquete Vulcão por dentro sendo montada, das folhas de papel até ficar pronta"><img src="img/montagem-vulcao.webp" width="720" height="720" alt=""></a>
+</section>
+
+<section class="kit">
+  <h2>As 50 maquetes</h2>
+  <h3>Planeta Terra</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/clipe-ciclo-da-agua.mp4" aria-label="Vídeo da maquete: Ciclo da água"><img src="img/clipe-ciclo-da-agua.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Ciclo da água</span></li>
+    <li><a class="ver" href="img/vulcao-g.webp"><i><img src="img/vulcao.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Vulcão por dentro</span></a></li>
+    <li><a class="ver" href="img/camadas-da-terra-g.webp"><i><img src="img/camadas-da-terra.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Camadas da Terra</span></a></li>
+    <li><a class="ver" href="img/placas-tectonicas-g.webp"><i><img src="img/placas-tectonicas.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Placas tectônicas</span></a></li>
+    <li><a class="ver" href="img/camadas-do-solo-g.webp"><i><img src="img/camadas-do-solo.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Camadas do solo</span></a></li>
+    <li><a class="ver" href="img/relevo-g.webp"><i><img src="img/relevo.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Formas de relevo</span></a></li>
+    <li><a class="ver" href="img/rio-g.webp"><i><img src="img/rio.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Rio: da nascente à foz</span></a></li>
+    <li><a class="ver" href="img/camadas-da-atmosfera-g.webp"><i><img src="img/camadas-da-atmosfera.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Camadas da atmosfera</span></a></li>
+  </ul>
+  <h3>Espaço</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/giro-sistema-solar.mp4" aria-label="Vídeo da maquete: Sistema solar"><img src="img/giro-sistema-solar.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Sistema solar</span></li>
+    <li><a class="ver" href="img/fases-da-lua-g.webp"><i><img src="img/fases-da-lua.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Fases da Lua</span></a></li>
+    <li><a class="ver" href="img/dia-e-noite-g.webp"><i><img src="img/dia-e-noite.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Dia e noite</span></a></li>
+    <li><a class="ver" href="img/estacoes-do-ano-g.webp"><i><img src="img/estacoes-do-ano.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Estações do ano</span></a></li>
+    <li><a class="ver" href="img/eclipses-g.webp"><i><img src="img/eclipses.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Eclipses</span></a></li>
+    <li><a class="ver" href="img/foguete-g.webp"><i><img src="img/foguete.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Foguete na plataforma</span></a></li>
+  </ul>
+  <h3>Corpo e células</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/clipe-coracao.mp4" aria-label="Vídeo da maquete: Coração por dentro"><img src="img/clipe-coracao.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Coração por dentro</span></li>
+    <li><a class="ver" href="img/sistema-digestorio-g.webp"><i><img src="img/sistema-digestorio.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Sistema digestório</span></a></li>
+    <li><a class="ver" href="img/sistema-respiratorio-g.webp"><i><img src="img/sistema-respiratorio.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Sistema respiratório</span></a></li>
+    <li><a class="ver" href="img/esqueleto-g.webp"><i><img src="img/esqueleto.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Esqueleto</span></a></li>
+    <li><a class="ver" href="img/dente-g.webp"><i><img src="img/dente.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Dente por dentro</span></a></li>
+    <li><a class="ver" href="img/olho-g.webp"><i><img src="img/olho.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Olho por dentro</span></a></li>
+    <li><a class="ver" href="img/pele-g.webp"><i><img src="img/pele.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Pele por dentro</span></a></li>
+    <li><a class="ver" href="img/celula-animal-g.webp"><i><img src="img/celula-animal.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Célula animal</span></a></li>
+    <li><a class="ver" href="img/celula-vegetal-g.webp"><i><img src="img/celula-vegetal.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Célula vegetal</span></a></li>
+  </ul>
+  <h3>Plantas</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/giro-flor.mp4" aria-label="Vídeo da maquete: Flor por dentro"><img src="img/giro-flor.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Flor por dentro</span></li>
+    <li><a class="ver" href="img/partes-da-planta-g.webp"><i><img src="img/partes-da-planta.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Partes da planta</span></a></li>
+    <li><a class="ver" href="img/fotossintese-g.webp"><i><img src="img/fotossintese.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Fotossíntese</span></a></li>
+    <li><a class="ver" href="img/horta-g.webp"><i><img src="img/horta.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Horta da escola</span></a></li>
+  </ul>
+  <h3>Bichos</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/clipe-dinossauros.mp4" aria-label="Vídeo da maquete: Mundo dos dinossauros"><img src="img/clipe-dinossauros.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Mundo dos dinossauros</span></li>
+    <li><a class="ver" href="img/fundo-do-mar-g.webp"><i><img src="img/fundo-do-mar.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Fundo do mar</span></a></li>
+    <li><a class="ver" href="img/savana-g.webp"><i><img src="img/savana.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Savana africana</span></a></li>
+    <li><a class="ver" href="img/polos-g.webp"><i><img src="img/polos.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Polo Norte e Polo Sul</span></a></li>
+    <li><a class="ver" href="img/vida-da-borboleta-g.webp"><i><img src="img/vida-da-borboleta.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Vida da borboleta</span></a></li>
+    <li><a class="ver" href="img/vida-do-sapo-g.webp"><i><img src="img/vida-do-sapo.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Vida do sapo</span></a></li>
+    <li><a class="ver" href="img/formigueiro-g.webp"><i><img src="img/formigueiro.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Formigueiro por dentro</span></a></li>
+    <li><a class="ver" href="img/cadeia-alimentar-g.webp"><i><img src="img/cadeia-alimentar.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Cadeia alimentar</span></a></li>
+  </ul>
+  <h3>Biomas do Brasil</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/giro-amazonia.mp4" aria-label="Vídeo da maquete: Amazônia"><img src="img/giro-amazonia.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Amazônia</span></li>
+    <li><a class="ver" href="img/cerrado-g.webp"><i><img src="img/cerrado.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Cerrado</span></a></li>
+    <li><a class="ver" href="img/caatinga-g.webp"><i><img src="img/caatinga.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Caatinga</span></a></li>
+    <li><a class="ver" href="img/mata-atlantica-g.webp"><i><img src="img/mata-atlantica.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Mata Atlântica</span></a></li>
+    <li><a class="ver" href="img/pantanal-g.webp"><i><img src="img/pantanal.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Pantanal</span></a></li>
+    <li><a class="ver" href="img/pampa-g.webp"><i><img src="img/pampa.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Pampa</span></a></li>
+    <li><a class="ver" href="img/manguezal-g.webp"><i><img src="img/manguezal.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Manguezal</span></a></li>
+  </ul>
+  <h3>Cidade e ambiente</h3>
+  <ul class="fotos">
+    <li class="abre"><a class="filme" href="img/clipe-hidreletrica.mp4" aria-label="Vídeo da maquete: Usina hidrelétrica"><img src="img/clipe-hidreletrica.webp" width="720" height="540" loading="lazy" decoding="async" alt=""></a><span>Usina hidrelétrica</span></li>
+    <li><a class="ver" href="img/cidade-e-campo-g.webp"><i><img src="img/cidade-e-campo.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Cidade e campo</span></a></li>
+    <li><a class="ver" href="img/casa-por-dentro-g.webp"><i><img src="img/casa-por-dentro.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Casa por dentro</span></a></li>
+    <li><a class="ver" href="img/transito-g.webp"><i><img src="img/transito.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Trânsito seguro</span></a></li>
+    <li><a class="ver" href="img/energia-limpa-g.webp"><i><img src="img/energia-limpa.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Energia limpa</span></a></li>
+    <li><a class="ver" href="img/tratamento-de-agua-g.webp"><i><img src="img/tratamento-de-agua.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Tratamento de água</span></a></li>
+    <li><a class="ver" href="img/coleta-seletiva-g.webp"><i><img src="img/coleta-seletiva.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Coleta seletiva</span></a></li>
+    <li><a class="ver" href="img/quintal-sem-dengue-g.webp"><i><img src="img/quintal-sem-dengue.webp" width="520" height="390" loading="lazy" decoding="async" alt="Maquete de papel"></i><span>Quintal sem dengue</span></a></li>
+  </ul>
+</section>
+
+<section class="folhas">
+  <h2>O que vem em cada uma</h2>
+  <ul class="fotos">
+    <li><a class="ver" href="img/molde-colorido-savana-p2-g.webp"><img src="img/molde-colorido-savana-p2.webp" width="640" height="453" loading="lazy" decoding="async" alt="Folha da maquete Savana africana"><span>Molde colorido</span></a></li>
+    <li><a class="ver" href="img/molde-para-pintar-savana-b2-g.webp"><img src="img/molde-para-pintar-savana-b2.webp" width="640" height="453" loading="lazy" decoding="async" alt="Folha da maquete Savana africana"><span>Molde para pintar</span></a></li>
+    <li><a class="ver" href="img/passo-a-passo-savana-ficha-g.webp"><img src="img/passo-a-passo-savana-ficha.webp" width="640" height="453" loading="lazy" decoding="async" alt="Folha da maquete Savana africana"><span>Passo a passo</span></a></li>
+    <li><a class="ver" href="img/para-apresentar-savana-fala-g.webp"><img src="img/para-apresentar-savana-fala.webp" width="640" height="453" loading="lazy" decoding="async" alt="Folha da maquete Savana africana"><span>Para apresentar</span></a></li>
+  </ul>
+</section>
+
+<section class="fim">
+  <p class="preco"><small>R$ </small>27</p>
+  <a class="btn" href="#">Quero as 50 maquetes</a>
+  <p>Pagamento único, por Pix ou cartão. 7 dias para pedir o dinheiro de volta.</p>
+</section>
+
+<section class="duvidas" aria-label="Dúvidas">
+  <details><summary>Como recebo?</summary><p>Por e-mail da Kiwify, assim que o pagamento é aprovado. Você toca no botão, cria uma senha e entra. Cada maquete tem o vídeo e o PDF para baixar.</p></details>
+  <details><summary>Qual o tamanho?</summary><p>Pronta, a maioria tem uns 18 cm de largura. Cada uma usa até 2 folhas A4.</p></details>
+  <details><summary>Que papel uso?</summary><p>Papel A4 de 180 g, que é mais firme. Se a sua impressora não puxar, a papelaria imprime. Separe também tesoura, cola, régua e uma caneta sem tinta, para marcar as dobras. Criança pequena corta com um adulto por perto.</p></details>
+  <details><summary>Não tenho impressora</summary><p>Mande o PDF para uma papelaria e peça assim: “só as páginas 3 e 4, coloridas, em folha A4 de 180 g, em tamanho real, sem ajustar à página”. A primeira página do PDF diz os números certos.</p></details>
+  <details><summary>Posso usar com a turma?</summary><p>Pode. Imprima quantas vezes quiser, para a sua família ou a sua turma. Só não pode revender nem repassar o arquivo.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias, depois da compra aprovada, para pedir o dinheiro de volta. Peça em reembolso.kiwify.com.br ou escreva para o contato no fim da página. O valor volta inteiro e você não precisa explicar o motivo.</p></details>
+</section>
+</main>
+
+<footer>
+  <dl><dt>Quem vende</dt><dd>AlexConstroe</dd><dt>Contato</dt><dd>Direct do <a href="https://www.instagram.com/alexconstroe/">@alexconstroe</a> no Instagram</dd></dl>
+  <a href="termos.html">Termos e privacidade</a>
+</footer>
+
+<div class="barra"><p class="preco"><small>R$ </small>27</p><a class="btn" href="#">Quero as 50 maquetes</a></div>
+<div class="aviso" role="status"></div>
+<dialog aria-labelledby="t-grande"><header><h2 id="t-grande"></h2><button type="button">Fechar</button></header><div class="rola"></div></dialog>
+
+<script>
+(() => {
+  const um = s => document.querySelector(s), todos = s => [...document.querySelectorAll(s)];
+  // em teste = aberta do computador: arquivo, localhost ou rede de casa. No endereço público, isto é falso
+  const TESTE = !/^https?:$/.test(location.protocol) || /^(localhost|\[::1\]|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname);
+
+  // botões: levam junto de onde a pessoa veio. src e sck vão sempre os dois: se vier só um, ele vale pelos dois
+  const veio = new URLSearchParams([...new URLSearchParams(location.search)].filter(([k, v]) => v && /^(utm_\w+|src|sck)$/.test(k)));
+  [['src', 'sck'], ['sck', 'src']].forEach(([tem, falta]) => { if (veio.has(tem) && !veio.has(falta)) veio.set(falta, veio.get(tem)); });
+  const aviso = um('.aviso'); let some;
+  todos('.btn').forEach(b => {
+    if (PAGINA.link) { const u = new URL(PAGINA.link); veio.forEach((v, k) => u.searchParams.set(k, v)); b.href = u.href; return; }
+    b.addEventListener('click', e => {
+      e.preventDefault();
+      aviso.textContent = TESTE ? 'Rascunho: aqui vai abrir o pagamento de R$\u00a0' + PAGINA.preco + '. Falta colocar o link.' : 'Este kit ainda não está à venda.';
+      aviso.classList.add('vem'); clearTimeout(some); some = setTimeout(() => aviso.classList.remove('vem'), 6000);
+    });
+  });
+
+  // vídeos: a imagem já está na página. O vídeo só nasce quando chega perto, toca sem som enquanto aparece e para quando sai.
+  // Um toque para ou volta. Se ele não abrir ou o celular não deixar tocar, fica a imagem.
+  const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches || !!navigator.connection?.saveData;
+  const perto = new IntersectionObserver(v => v.forEach(i => { if (i.isIntersecting) { perto.unobserve(i.target); i.target.chegou(); } }), { rootMargin: '350px 0px' });
+  todos('.filme').forEach(f => {
+    let video, quieto = calmo, aparece = false, quebrou = false;
+    const nasce = () => {
+      if (video || quebrou) return;
+      video = document.createElement('video');
+      video.muted = video.loop = video.playsInline = true; video.preload = 'auto'; video.tabIndex = -1;
+      video.addEventListener('playing', () => f.classList.add('vivo'));
+      video.addEventListener('error', () => { quebrou = true; f.classList.remove('vivo', 'parado'); f.style.cursor = 'default'; f.removeAttribute('role'); video.remove(); });
+      video.src = f.href; f.append(video);
+    };
+    const acerta = () => {
+      if (quebrou) return;
+      f.classList.toggle('parado', quieto);
+      if (quieto || !aparece) { video?.pause(); return; }
+      nasce(); video.play().catch(e => { if (e.name == 'NotAllowedError') { quieto = true; f.classList.add('parado'); } });
+    };
+    f.chegou = () => { if (!quieto) nasce(); };
+    f.setAttribute('role', 'button'); f.classList.toggle('parado', quieto);
+    f.addEventListener('click', e => { e.preventDefault(); quieto = !quieto; aparece = true; acerta(); });
+    f.addEventListener('keydown', e => { if (e.key == ' ') { e.preventDefault(); f.click(); } });
+    new IntersectionObserver(v => { aparece = v[v.length - 1].intersectionRatio >= .4; acerta(); }, { threshold: [0, .4] }).observe(f);
+  });
+  // nada de vídeo na abertura: eles só começam a baixar depois que a pessoa rola a página
+  addEventListener('scroll', () => todos('.filme').forEach(f => perto.observe(f)), { once: true, passive: true });
+
+  // foto grande: o primeiro toque abre inteira, o segundo chega perto
+  const grande = um('dialog'), rola = um('.rola');
+  todos('.ver').forEach(a => a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || !grande.showModal) return;   // aparelho antigo: abre a imagem direto
+    e.preventDefault();
+    const pequena = a.querySelector('img'), i = new Image(pequena.width, pequena.height);
+    i.src = a.href; i.alt = pequena.alt; i.style.setProperty('--forma', pequena.getAttribute('width') / pequena.getAttribute('height'));
+    i.style.background = 'url(' + pequena.src + ') 0 0/100% 100%'; i.onload = () => { i.style.background = ''; };
+    um('#t-grande').textContent = a.textContent.trim();
+    rola.classList.remove('perto'); rola.replaceChildren(i); grande.showModal();
+  }));
+  grande.addEventListener('click', e => {
+    if (e.target.tagName !== 'IMG') { grande.close(); return; }
+    const x = e.offsetX / e.target.offsetWidth, y = e.offsetY / e.target.offsetHeight;
+    rola.classList.toggle('perto');
+    rola.scrollTo({ left: x * e.target.offsetWidth - rola.clientWidth / 2, top: y * e.target.offsetHeight - rola.clientHeight / 2, behavior: 'instant' });
+  });
+
+  // barra de baixo: só aparece quando não há outro botão de compra na tela
+  const barra = um('.barra'), naTela = new Set();
+  const olho = new IntersectionObserver(v => { v.forEach(i => naTela[i.isIntersecting ? 'add' : 'delete'](i.target)); barra.classList.toggle('vem', !naTela.size); }, { threshold: .6 });
+  todos('.topo .btn,.fim .btn').forEach(b => olho.observe(b));
+})();
+</script>
+</body>
+</html>
