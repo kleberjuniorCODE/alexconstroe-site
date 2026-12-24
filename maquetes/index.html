@@ -10,7 +10,7 @@ const PAGINA = {
   preco: '27',
   link:  'https://pay.kiwify.com.br/FjVgGKo',
   site:  'https://alexconstroe.com.br/maquetes',
-  pixel: '',
+  pixel: '1628924579257038',
   vende: { nome: 'Kleber de Almeida Araujo Junior', contato: 'Direct do @maquetepordentro no Instagram', cnpj: '66.614.770/0001-32', endereco: '' }
 };
 </script>
@@ -288,6 +288,15 @@ dialog button{flex:none;min-height:50px;padding:6px 20px 8px;border:0;border-rad
   <a href="termos.html">Termos e privacidade</a>
 </footer>
 
+<script>
+(() => {
+  if (!/^https?:$/.test(location.protocol) || /^(localhost|\[::1\]|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname)) return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1628924579257038'); fbq('track', 'PageView');
+  fbq('track', 'ViewContent', { content_name: "50 maquetes de papel", value: 27, currency: 'BRL' });
+  document.addEventListener('click', e => { if (e.target.closest('.btn')) fbq('trackCustom', 'TocouEmComprar'); });
+})();
+</script>
 <div class="barra"><p class="preco"><small>R$ </small>27</p><a class="btn" href="https://pay.kiwify.com.br/FjVgGKo">Quero as 50 maquetes</a></div>
 <div class="aviso" role="status"></div>
 <dialog aria-labelledby="t-grande"><header><h2 id="t-grande"></h2><button type="button">Fechar</button></header><div class="rola"></div></dialog>
