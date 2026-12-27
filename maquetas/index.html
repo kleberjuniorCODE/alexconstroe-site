@@ -291,6 +291,26 @@ dialog button{flex:none;min-height:50px;padding:6px 20px 8px;border:0;border-rad
   <a href="terminos.html">Términos y privacidad</a>
 </footer>
 
+<style>.permiso{position:fixed;inset:auto 12px 12px;z-index:9;max-width:480px;margin:auto;padding:16px 18px;border-radius:16px;background:#fff;color:#1f2a44;box-shadow:0 6px 30px #1f2a4455;font-size:17px;line-height:1.35}.permiso p{margin:0 0 12px}.permiso div{display:grid;grid-template-columns:1fr 1fr;gap:10px}.permiso button{min-height:48px;border:2px solid #1f2a44;border-radius:12px;background:#fff;color:#1f2a44;font:800 17px Nunito,sans-serif;cursor:pointer}</style>
+<script>
+(() => {
+  if (!/^https?:$/.test(location.protocol) || /^(localhost|\[::1\]|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname)) return;
+  const liga = () => {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1538028704615162'); fbq('track', 'PageView');
+  fbq('track', 'ViewContent', { content_name: "50 maquetas de papel para imprimir y armar", value: 7.5, currency: 'USD' });
+  document.addEventListener('click', e => { if (e.target.closest('.btn')) fbq('trackCustom', 'TocoComprar'); });
+  };
+  let zona = '', dijo = null; try { zona = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch {} try { dijo = localStorage.getItem('permiso'); } catch {}
+  if (dijo == 'si') return liga();
+  if (!/^(Europe\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Africa\/Ceuta|Arctic\/|$)/.test(zona)) return liga();
+  if (dijo == 'no') return;
+  const c = document.createElement('div'); c.className = 'permiso'; c.setAttribute('role', 'region'); c.setAttribute('aria-label', 'Cookies');
+  c.innerHTML = '<p>¿Nos dejas usar cookies de Meta para saber si el anuncio funciona? La página sirve igual si dices que no. <a href="terminos.html">Más detalles</a></p><div><button type="button">Rechazar</button><button type="button">Aceptar</button></div>';
+  c.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const si = b.textContent == 'Aceptar'; try { localStorage.setItem('permiso', si ? 'si' : 'no'); } catch {} c.remove(); if (si) liga(); });
+  document.body.append(c);
+})();
+</script>
 <div class="barra"><p class="preco"><small>US$</small>7.50<span>dólares</span></p><a class="btn" href="https://pay.cakto.com.br/a5rpfi5_1559085">Quiero las 50 maquetas</a></div>
 <div class="aviso" role="status"></div>
 <dialog aria-labelledby="t-grande"><header><h2 id="t-grande"></h2><button type="button">Cerrar</button></header><div class="rola"></div></dialog>
