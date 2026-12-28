@@ -69,7 +69,7 @@ h1, h2, h3, .marca { font-family: "Fredoka", "Nunito", sans-serif; font-weight: 
 .btn.vermelho { background: var(--vermelho); color: #fff; box-shadow: 0 7px 0 var(--vermelho-d); }
 .btn.vermelho:active { box-shadow: 0 3px 0 var(--vermelho-d); }
 .btn.laranja { background: #d96a00; color: #fff; box-shadow: 0 7px 0 #a85200; }
-.btn.branco { background: #fff; color: var(--marrom); box-shadow: 0 7px 0 rgba(74,44,29,.18); }
+.btn.branco { background: #fff; color: var(--marrom); outline: 2px solid rgba(74,44,29,.16); outline-offset: -2px; box-shadow: 0 7px 0 rgba(74,44,29,.18); }
 .btn.peq { padding: 11px 18px; font-size: 15px; border-radius: 14px; box-shadow: 0 5px 0 var(--vermelho-d); }
 
 .card { background: var(--creme); border-radius: 32px; padding: 32px; box-shadow: 0 10px 0 rgba(74,44,29,.15); }
@@ -121,15 +121,8 @@ code { font-family: ui-monospace, Consolas, monospace; background: rgba(74,44,29
 .item p { margin: 0; color: #fff; font-weight: 600; }
 
 /* ---------- provas: vídeos de verdade ---------- */
-.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 36px; margin-bottom: 40px; }
 .tela { position: relative; aspect-ratio: 9/16; border-radius: 32px; background: #1b120c; padding: 8px; box-shadow: 0 12px 0 rgba(74,44,29,.22); }
-.videos .tela video { pointer-events: none; } .tela video { width: 100%; height: 100%; object-fit: cover; border-radius: 25px; background: #9fdcff; display: block; }
-.tela .nome { position: absolute; left: 50%; bottom: -16px; transform: translateX(-50%); background: var(--amarelo); border-radius: 99px; padding: 6px 16px; font: 700 16px "Fredoka"; white-space: nowrap; box-shadow: 0 4px 0 rgba(74,44,29,.18); }
-.tela:nth-child(1) { transform: rotate(-2deg); }
-.tela:nth-child(2) { transform: rotate(2deg); }
-.galeria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-.galeria img { width: 100%; height: auto; border-radius: 20px; aspect-ratio: 9/16; object-fit: cover; box-shadow: 0 8px 0 rgba(74,44,29,.15); background: #9fdcff; transition: transform .2s; }
-.galeria img:hover { transform: translateY(-6px) rotate(-1deg); }
+.tela video { width: 100%; height: 100%; object-fit: cover; border-radius: 25px; background: #9fdcff; display: block; }
 .verdade { text-align: center; font-weight: 800; color: var(--suave); margin: 26px auto 0; max-width: 60ch; }
 
 /* ---------- estádios: fileira que desliza no celular ---------- */
@@ -143,13 +136,6 @@ code { font-family: ui-monospace, Consolas, monospace; background: rgba(74,44,29
 .centro { text-align: center; margin: 34px 0 0; }
 #estadios .titulo p, #estadios .verdade { color: var(--marrom); }
 
-/* ---------- novo: kit 2.0 ---------- */
-.novos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.novo { background: #fff; border-radius: 24px; padding: 24px; box-shadow: 0 8px 0 rgba(74,44,29,.12); }
-.novo .ic { font-size: 30px; line-height: 1.2; }
-.novo h3 { margin: 8px 0 6px; font-size: 22px; line-height: 1.15; }
-.novo p { margin: 0; font-weight: 600; color: var(--suave); }
-
 /* ---------- como você usa no Claude: 4 passos com a tela real ---------- */
 .uso { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .uso .passo { padding: 18px 18px 24px; }
@@ -160,16 +146,32 @@ code { font-family: ui-monospace, Consolas, monospace; background: rgba(74,44,29
 .uso .cab h3 { margin: 0; line-height: 1.15; }
 .uso .fala { display: block; background: var(--creme); border-radius: 14px; padding: 10px 14px; margin-top: 12px; font-weight: 800; color: var(--marrom); }
 
-/* ---------- como o kit chega (na hora e no 8º dia) ---------- */
-.entrega { max-width: 860px; margin: 44px auto 0; background: #fff; border-radius: 26px; padding: 26px; box-shadow: 0 8px 0 rgba(74,44,29,.12); }
-.entrega h3 { text-align: center; margin: 0 0 18px; font-size: 26px; }
-.entrega .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.entrega .duas > div { background: var(--creme); border-radius: 18px; padding: 18px 20px; }
-.entrega .quando { display: inline-block; background: var(--azul); color: #fff; border-radius: 99px; padding: 4px 12px; font-weight: 900; font-size: 14px; }
-.entrega .duas > div + div .quando { background: var(--vermelho-d); }
-.entrega b.nome-kit { display: block; font: 700 22px "Fredoka"; margin: 8px 0 4px; }
-.entrega p { margin: 0; font-weight: 600; color: var(--suave); }
-.entrega .pe { text-align: center; margin-top: 16px; font-weight: 700; }
+/* ---------- números do canal ---------- */
+.numeros { background: var(--marrom); color: #fff; padding: 26px 0; }
+.numeros .wrap { display: flex; align-items: center; justify-content: space-between; gap: 14px 30px; }
+.numeros p { margin: 0; font: 700 20px/1.15 "Fredoka"; max-width: 9em; }
+.numeros ul { display: flex; gap: 44px; margin: 0; padding: 0; list-style: none; text-align: center; }
+.numeros li b { display: block; font: 700 34px/1.05 "Fredoka"; color: var(--amarelo); white-space: nowrap; }
+.numeros li span { font-weight: 700; font-size: 15px; }
+.numeros a { font-weight: 800; }
+
+/* ---------- exemplo inteiro, com som ---------- */
+.exemplo { display: grid; grid-template-columns: 320px 1fr; gap: 60px; align-items: center; max-width: 940px; }
+.exemplo .tela { transform: none; }
+.exemplo h2 { font-size: clamp(30px, 4.5vw, 46px); line-height: 1.05; margin: 14px 0 12px; }
+.exemplo h2 em { font-style: normal; color: var(--vermelho-d); }
+.exemplo p { font-weight: 700; margin: 0 0 14px; font-size: 18px; }
+.exemplo ul { margin: 0 0 16px; padding: 0; list-style: none; }
+.exemplo li { padding: 5px 0 5px 34px; position: relative; font-weight: 800; }
+.exemplo li::before { content: "✓"; position: absolute; left: 0; top: 5px; width: 24px; height: 24px; border-radius: 8px; background: #237a38; color: #fff; display: grid; place-items: center; font-weight: 900; font-size: 14px; }
+
+/* ---------- aulas ---------- */
+.sub-aulas { text-align: center; font-size: 28px; line-height: 1.15; margin: 48px 0 20px; }
+.aulas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.aulas img { width: 100%; height: auto; border-radius: 16px; margin-bottom: 10px; }
+.aulas b { display: block; font: 700 18px/1.2 "Fredoka"; }
+.aulas span, .nota-azul { font-weight: 700; color: #d6e3ff; }
+.nota-azul { text-align: center; max-width: 60ch; margin: 24px auto 0; }
 
 /* ---------- bônus: 3 kits novos ---------- */
 .faixa.noite { background: radial-gradient(1200px 600px at 50% 0, #2b2f7a 0, #15173d 55%, #0d0e26 100%); color: #fff; }
@@ -279,8 +281,27 @@ footer { padding: 30px 0 40px; text-align: center; font-weight: 700; color: var(
   .celular { transform: none; }
   .celular .alex { width: 84px; height: 84px; left: -20px; }
   .celular .presente { right: -12px; }
-  .precisa, .pra, .kits, .novos, .uso, .entrega .duas { grid-template-columns: 1fr; }
+  .precisa, .pra, .kits, .uso { grid-template-columns: 1fr; }
   .hero { gap: 26px; }
+  .faixa { padding: 52px 0; }
+  .titulo { margin-bottom: 26px; }
+  .hero { padding-bottom: 44px; }
+  .hero .acoes .btn { width: 100%; max-width: 320px; padding: 16px 20px; }
+  .numeros { padding: 20px 0; }
+  .numeros .wrap { flex-direction: column; gap: 10px; }
+  .numeros p { max-width: none; }
+  .numeros ul { gap: 20px; }
+  .numeros li b { font-size: 25px; }
+  .numeros li span { font-size: 13px; }
+  .uso { gap: 18px; }
+  .exemplo { grid-template-columns: 1fr; gap: 26px; }
+  .exemplo .tela { width: min(290px, 78vw); margin: 0 auto; }
+  .exemplo > div:last-child { text-align: center; }
+  .exemplo ul { width: fit-content; margin: 0 auto 16px; text-align: left; }
+  .aulas, .kits { display: flex; align-items: stretch; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin: 0 -20px; padding: 4px 20px 16px; scroll-padding: 0 20px; scrollbar-width: none; }
+  .aulas::-webkit-scrollbar, .kits::-webkit-scrollbar { display: none; }
+  .aulas li { width: 66vw; max-width: 280px; flex: none; scroll-snap-align: start; }
+  .kits .kit { width: 74vw; max-width: 300px; flex: none; scroll-snap-align: start; }
   .hero h1 { font-size: clamp(32px, 9.2vw, 52px); margin: 12px 0 12px; }
   .hero .sub { margin-bottom: 14px; font-size: 17px; line-height: 1.4; }
   .chips { gap: 6px; margin-bottom: 18px; }
@@ -291,22 +312,13 @@ footer { padding: 30px 0 40px; text-align: center; font-weight: 700; color: var(
   .item { display: grid; grid-template-columns: 44px 1fr; column-gap: 8px; padding: 16px 18px; }
   .item .ic { grid-row: 1 / 3; }
   .item h3 { margin: 4px 0 2px; }
-  .novos { gap: 14px; }
-  .novo { display: grid; grid-template-columns: 44px 1fr; column-gap: 10px; padding: 20px; }
-  .novo .ic { grid-row: 1 / 3; }
-  .novo h3 { margin: 4px 0 4px; }
   .estadios { flex-wrap: nowrap; justify-content: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -20px; padding: 4px 20px 16px; scroll-padding: 0 20px; scrollbar-width: none; }
   .estadios::-webkit-scrollbar { display: none; }
   .estadio { width: 64vw; max-width: 270px; flex: none; scroll-snap-align: start; }
   .deslize { display: block; text-align: center; font-weight: 800; margin: 0 0 14px; }
-  .entrega { padding: 22px 16px; }
-  .kits { max-width: 420px; margin: 0 auto; }
   .bonus-topo { grid-template-columns: 1fr; text-align: center; }
   .bonus-topo .tela { width: min(280px, 76vw); margin: 0 auto; }
   .bonus-topo li { text-align: left; }
-  .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .tela .nome { font-size: 14px; }
-  .galeria { grid-template-columns: repeat(2, 1fr); }
   .topo .btn { display: none; }
   .barra { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; gap: 12px; align-items: center; justify-content: space-between;
     background: #fff; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 20px rgba(74,44,29,.18); transform: translateY(110%); transition: transform .25s; }
@@ -369,6 +381,7 @@ fbq('track', 'PageView');
       </ul>
       <div class="acoes">
         <a class="btn vermelho" href="#oferta">Quero meu kit agora</a>
+        <a class="btn branco" href="#exemplo">▶ Ver um vídeo pronto</a>
       </div>
       <p class="garantia-mini">🛡️ 7 dias de garantia · comece hoje · 🎁 3 kits de bônus</p>
     </div>
@@ -380,12 +393,24 @@ fbq('track', 'PageView');
   </section>
 </div>
 
-<section class="faixa" id="estadios" style="padding-top:20px">
+<section class="numeros" aria-label="Números do canal">
+  <div class="wrap">
+    <p>O canal por trás do kit</p>
+    <ul>
+      <li><b>4,8 milhões</b><span>de visualizações</span></li>
+      <li><b>15 mil</b><span>inscritos</span></li>
+      <li><b>47</b><span>vídeos publicados</span></li>
+    </ul>
+    <a href="https://www.youtube.com/@alexconstroe" target="_blank" rel="noopener">Conferir no YouTube</a>
+  </div>
+</section>
+
+<section class="faixa" id="estadios">
   <div class="wrap">
     <div class="titulo">
       <span class="selo">🏟️ Estádios</span>
       <h2>Do terreno vazio <span style="color:var(--vermelho-d)">à casa cheia</span></h2>
-      <p>São os vídeos que mais trazem gente pro canal. Veja pedaços de dois, feitos com o motor novo. No kit, os estádios abrem no 8º dia, com o Kit Definitivo.</p>
+      <p>São os vídeos que mais trazem gente pro canal. A obra sobe por dentro, a torcida entra e o telhado fecha.</p>
     </div>
     <p class="deslize">Arraste pro lado 👉</p>
     <ul class="estadios">
@@ -397,31 +422,13 @@ fbq('track', 'PageView');
       <li class="estadio"><div class="quadro"><video data-src="media/est-grama.mp4" data-poster="media/est-grama.webp" autoplay muted loop playsinline preload="none" width="360" height="640" aria-label="Gramado por dentro: O tapete desenrola e a câmera entra na grama"></video></div><h3>Gramado por dentro</h3><p>O tapete desenrola e a câmera entra na grama</p></li>
       <li class="estadio"><div class="quadro"><video data-src="media/est-show.mp4" data-poster="media/est-show.webp" autoplay muted loop playsinline preload="none" width="360" height="640" aria-label="Dia de show: A arquibancada recolhe e o palco entra"></video></div><h3>Dia de show</h3><p>A arquibancada recolhe e o palco entra</p></li>
     </ul>
-    <p class="verdade">Vídeos do canal AlexConstroe. O boneco 3D do canal é exclusivo: no kit vem um Alex pronto em versão cartoon, e você também pode criar o seu. Canal independente, sem ligação com clubes, estádios ou patrocinadores.</p>
+    <p class="verdade">Vídeos do canal AlexConstroe. O boneco 3D do canal é exclusivo: no kit vem um Alex pronto em versão cartoon, e você também pode criar o seu. Cada canal cresce no seu ritmo: o resultado depende do que você posta. Canal independente, sem ligação com clubes, estádios ou patrocinadores.</p>
     <p class="centro"><a class="btn vermelho" href="#oferta">Quero fazer o meu</a></p>
   </div>
 </section>
 
-<section class="faixa creme" id="novo">
-  <div class="wrap">
-    <div class="titulo">
-      <span class="selo">Novo: Kit 2.0</span>
-      <h2>O que mudou <em>nesta versão</em></h2>
-      <p>Mais detalhe na obra, mais vida no estádio e vídeos maiores.</p>
-    </div>
-    <div class="novos">
-      <div class="novo"><div class="ic">🏟️</div><h3>Motor 3D novo</h3><p>Terra, grama, céu e cidade muito mais reais. No estádio, tem torcida na arquibancada, jogo em campo, chuva e máquinas trabalhando.</p></div>
-      <div class="novo"><div class="ic">⛏️</div><h3>Obra em corte</h3><p>O chão aberto ao meio, como uma fatia de bolo. Dá pra ver a estaca descer e o concreto subir.</p></div>
-      <div class="novo"><div class="ic">🎬</div><h3>Vídeo longo pro YouTube</h3><p>De 8 a 15 minutos, deitado e dividido em capítulos. Bom pra contar a história inteira de um estádio.</p></div>
-      <div class="novo"><div class="ic">🎵</div><h3>Trilha com música e efeitos</h3><p>Música de fundo e som de obra na hora certa, sempre mais baixos que a narração.</p></div>
-      <div class="novo"><div class="ic">🔎</div><h3>Conferência quadro a quadro</h3><p>Antes de entregar, o kit procura piscadas, saltos e falhas na imagem, e o Claude conserta.</p></div>
-      <div class="novo"><div class="ic">👷</div><h3>Seu personagem ou o Alex</h3><p>Crie o seu, traga um que você já tem ou use o Alex pronto, de capacete vermelho e bigodão.</p></div>
-    </div>
-    <p class="verdade">O motor 3D novo já vem no Kit Inicial. Os estádios e o vídeo longo chegam com o Kit Definitivo, no 8º dia, nos planos Kit AlexConstroe e Premium. <a href="#entrega">Veja o que vem em cada data</a>.</p>
-  </div>
-</section>
 
-<!-- TELAS REAIS: coloque media/claude-1.webp a claude-4.webp (1200x750). Depois tire o comentário em volta de cada imagem abaixo. -->
+
 <section class="faixa" id="como-usa">
   <div class="wrap">
     <div class="titulo">
@@ -431,19 +438,19 @@ fbq('track', 'PageView');
     </div>
     <div class="uso">
       <div class="passo">
-        <!-- <a class="tela-claude" href="media/claude-1.webp" target="_blank" rel="noopener"><img src="media/claude-1.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aplicativo do Claude na aba Code, escolhendo a pasta do kit" onerror="this.parentNode.remove()"></a> -->
-        <div class="cab"><div class="n">1</div><h3>Abra o kit no Claude</h3></div><p>No aplicativo do Claude, no computador, entre na aba <b>Code</b> e escolha a pasta do kit. O que faltar instalar, ele instala com você.</p>
+        <div class="tela-claude"><img src="media/claude-1.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Menu do aplicativo do Claude com a opção Abrir uma pasta em destaque"></div>
+        <div class="cab"><div class="n">1</div><h3>Abra o kit no Claude</h3></div><p>No aplicativo do Claude, no computador, entre na aba <b>Code</b>, clique em <b>Abrir uma pasta</b> e escolha a do kit. O que faltar instalar, ele instala com você.</p>
       </div>
       <div class="passo">
-        <!-- <a class="tela-claude" href="media/claude-2.webp" target="_blank" rel="noopener"><img src="media/claude-2.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Primeira mensagem para o Claude pedindo um vídeo" onerror="this.parentNode.remove()"></a> -->
+        <div class="tela-claude"><img src="media/claude-2.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Caixa de mensagem do Claude com a pasta do kit escolhida"></div>
         <div class="cab"><div class="n">2</div><h3>Peça o vídeo</h3></div><p>Escreva do seu jeito qual obra você quer. Ele pesquisa, sugere a abertura e escreve o roteiro pra você aprovar.</p><span class="fala">“Quero um vídeo de como se constrói um poço no quintal.”</span>
       </div>
       <div class="passo">
-        <!-- <a class="tela-claude" href="media/claude-3.webp" target="_blank" rel="noopener"><img src="media/claude-3.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Claude mostrando a folha de fotos das cenas para aprovação" onerror="this.parentNode.remove()"></a> -->
+        <div class="tela-claude"><img src="media/claude-3.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Folha com dez fotos das cenas do vídeo do poço"></div>
         <div class="cab"><div class="n">3</div><h3>Aprove as fotos das cenas</h3></div><p>Você gera a voz no ElevenLabs e entrega o áudio. O Claude monta as cenas e mostra uma folha de fotos. Não gostou? Fale o que mudar.</p><span class="fala">“Aproxima mais a câmera quando a cobertura subir.”</span>
       </div>
       <div class="passo">
-        <!-- <a class="tela-claude" href="media/claude-4.webp" target="_blank" rel="noopener"><img src="media/claude-4.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Vídeo pronto entregue pelo Claude, com capa e legenda" onerror="this.parentNode.remove()"></a> -->
+        <div class="tela-claude"><img src="media/claude-4.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Capa e duas cenas do vídeo do poço pronto"></div>
         <div class="cab"><div class="n">4</div><h3>Receba o vídeo pronto</h3></div><p>Ele confere quadro a quadro, coloca música e efeitos e entrega o arquivo do vídeo, a capa e a legenda do post.</p>
       </div>
     </div>
@@ -455,40 +462,44 @@ fbq('track', 'PageView');
     <div class="titulo">
       <span class="selo" style="background:var(--amarelo);color:var(--marrom)">O que vem no kit</span>
       <h2>Um estúdio de obra inteiro numa pasta</h2>
-      <p>Tudo pronto pra você abrir no Claude e começar hoje.</p>
+      <p>Você abre no Claude e começa hoje.</p>
     </div>
     <div class="itens">
-      <div class="item"><div class="ic">🧠</div><h3>As instruções do Claude</h3><p>Receitas que levam o Claude da ideia ao post, pedindo sua aprovação nos momentos certos.</p></div>
-      <div class="item"><div class="ic">🏗️</div><h3>Motor 3D</h3><p>Escala real, terra em camadas, concreto, sombras, câmera que se mexe, etiquetas e legenda no vídeo.</p></div>
-      <div class="item"><div class="ic">👷</div><h3>Personagens</h3><p>O Alex pronto, outros personagens pra escolher e figurantes pra encher a obra. Ou crie o seu.</p></div>
-      <div class="item"><div class="ic">🚜</div><h3>Peças de obra</h3><p>Escavadeira, caminhão, trator, guindaste, estacas, ferragem e concreto que sobe na sua frente.</p></div>
-      <div class="item"><div class="ic">💧</div><h3>Efeitos</h3><p>Água enchendo, chuva, poeira, terra voando e explosão.</p></div>
-      <div class="item"><div class="ic">🔊</div><h3>Som</h3><p>O kit busca músicas e efeitos gratuitos na internet e encaixa cada um na hora certa.</p></div>
-      <div class="item"><div class="ic">💡</div><h3>Fórmula + 40 ganchos</h3><p>O jeito de escrever que segura a atenção e 40 ideias prontas pra começar. No Kit AlexConstroe e no Premium.</p></div>
-      <div class="item"><div class="ic">📂</div><h3>Projetos de exemplo</h3><p>Vídeos já montados, com tudo aberto, pra você e o Claude usarem como referência.</p></div>
-      <div class="item"><div class="ic">📘</div><h3>Guia em PDF</h3><p>Da instalação ao primeiro post, em português simples.</p></div>
+      <div class="item"><div class="ic">🧠</div><h3>O Claude já treinado</h3><p>Receitas que levam o Claude da ideia ao post, pedindo sua aprovação nos momentos certos.</p></div>
+      <div class="item"><div class="ic">🏟️</div><h3>Motor 3D</h3><p>Terra, grama, céu e cidade detalhados. No estádio, tem torcida, jogo em campo e chuva.</p></div>
+      <div class="item"><div class="ic">🚜</div><h3>Peças de obra</h3><p>Escavadeira, caminhão, guindaste, estacas, ferragem, concreto que sobe, poeira e explosão.</p></div>
+      <div class="item"><div class="ic">👷</div><h3>Seu personagem</h3><p>Use o Alex pronto, crie o seu ou traga um que você já tem.</p></div>
+      <div class="item"><div class="ic">🎬</div><h3>Curto e longo</h3><p>Vídeo em pé pro Reels, Shorts e TikTok, e vídeo longo de 8 a 15 minutos pro YouTube.</p></div>
+      <div class="item"><div class="ic">🔎</div><h3>Som e conferência</h3><p>Música e efeitos encaixados. Antes de entregar, o kit procura piscadas e falhas na imagem.</p></div>
     </div>
+    <h3 class="sub-aulas">E aulas em vídeo, passo a passo</h3>
+    <ul class="aulas">
+      <li><img src="media/aula-1.webp" width="640" height="360" loading="lazy" decoding="async" alt="Aula 1: instalar e abrir no Claude"><b>Instale e abra o kit</b><span>4 min</span></li>
+      <li><img src="media/aula-2.webp" width="640" height="360" loading="lazy" decoding="async" alt="Aula 2: seu primeiro vídeo"><b>Seu primeiro vídeo</b><span>5 min</span></li>
+      <li><img src="media/aula-3.webp" width="640" height="360" loading="lazy" decoding="async" alt="Aula 3: construa um estádio em 3D"><b>Construa um estádio</b><span>5 min</span></li>
+      <li><img src="media/aula-4.webp" width="640" height="360" loading="lazy" decoding="async" alt="Aula 4: vídeo longo para o YouTube"><b>Vídeo longo pro YouTube</b><span>5 min</span></li>
+    </ul>
+    <p class="nota-azul">As duas primeiras aulas vêm em todos os planos. Estádio e vídeo longo, no Kit AlexConstroe e no Premium. Tem também guia em PDF.</p>
   </div>
 </section>
 
-<section class="faixa">
-  <div class="wrap">
-    <div class="titulo">
-      <span class="selo">Não é só estádio</span>
-      <h2>Poço, túnel, ponte, <em>o que você quiser construir</em></h2>
-      <p>O mesmo jeito de fazer serve pra casa, túnel, prédio ou aquela obra que passa na sua cabeça.</p>
+<section class="faixa" id="exemplo">
+  <div class="wrap exemplo">
+    <div class="tela"><video src="media/exemplo-poco.mp4" poster="media/exemplo-poco.webp" controls playsinline preload="none" width="720" height="1280" aria-label="Vídeo completo: como se constrói um poço"></video></div>
+    <div>
+      <span class="selo">Vídeo completo · 28 segundos</span>
+      <h2>Aperte o play e <em>ligue o som</em></h2>
+      <p>Este vídeo do poço vem no kit como exemplo. Foi feito conversando com o Claude, sem programa de edição.</p>
+      <ul>
+        <li>Roteiro e abertura que prendem</li>
+        <li>Narração com legenda na hora certa</li>
+        <li>Obra aberta em corte, por dentro da terra</li>
+        <li>Música e efeitos de cada ação</li>
+        <li>Capa pronta pra postar</li>
+      </ul>
+      <p>O mesmo jeito serve pra casa, túnel, ponte, prédio ou aquela obra que passa na sua cabeça.</p>
+      <a class="btn vermelho" href="#oferta">Quero fazer o meu</a>
     </div>
-    <div class="videos">
-      <div class="tela"><video data-src="media/gif-poco.mp4" data-poster="media/gif-poco.webp" autoplay muted loop playsinline preload="none" width="360" height="640"></video><span class="nome">O poço do Alex</span></div>
-      <div class="tela"><video data-src="media/gif-perfura.mp4" data-poster="media/gif-perfura.webp" autoplay muted loop playsinline preload="none" width="360" height="640"></video><span class="nome">Por dentro da terra</span></div>
-    </div>
-    <div class="galeria">
-      <img src="media/cena-1.webp" width="360" height="640" decoding="async" alt="Alex cavando no quintal" loading="lazy">
-      <img src="media/cena-2.webp" width="360" height="640" decoding="async" alt="Perfuratriz furando o terreno em corte" loading="lazy">
-      <img src="media/cena-3.webp" width="360" height="640" decoding="async" alt="Tubo descendo e a água subindo no fundo do poço" loading="lazy">
-      <img src="media/cena-4.webp" width="360" height="640" decoding="async" alt="Família comemorando o poço pronto" loading="lazy">
-    </div>
-    <p class="verdade">Estes foram feitos só conversando com o Claude, com o kit. Nenhum programa de edição, nenhuma linha de código escrita à mão.</p>
   </div>
 </section>
 
@@ -595,14 +606,6 @@ fbq('track', 'PageView');
         <a class="btn laranja" data-plano="premium" href="#oferta">Quero o Premium</a>
       </div>
     </div>
-    <div class="entrega" id="entrega">
-      <h3>Como o kit chega pra você</h3>
-      <div class="duas">
-        <div><span class="quando">Na hora · todos os planos</span><b class="nome-kit">Kit Inicial</b><p>Até <b>10 vídeos finais</b>. Vídeos curtos de obra em corte, já com o motor 3D novo. Refazer o mesmo vídeo não gasta, e fotos, prévias e capas são livres.</p></div>
-        <div><span class="quando">No 8º dia · Kit e Premium</span><b class="nome-kit">Kit Definitivo</b><p><b>Sem limite de vídeos</b>, com os estádios e o vídeo longo pro YouTube. Entra na mesma pasta e não apaga nada do que você fez.</p></div>
-      </div>
-      <p class="pe">No <b>Kit AlexConstroe</b> e no <b>Premium</b>, o Definitivo libera depois dos 7 dias de garantia, sem pagar nada a mais. O <b>Básico</b> fica com o Kit Inicial, de até 10 vídeos.</p>
-    </div>
     <div class="selo-garantia" style="max-width:640px;margin:26px auto 0"><b>7</b><span>dias de garantia em todos os planos. Se não gostar, peça o reembolso pela Kiwify e recebe tudo de volta.</span></div>
   </div>
 </section>
@@ -612,7 +615,7 @@ fbq('track', 'PageView');
     <div class="titulo"><span class="selo">Dúvidas</span><h2>Perguntas frequentes</h2></div>
     <div class="faq">
       <details><summary>Preciso saber programar?</summary><p>Não. Você conversa em português com o Claude. Ele escreve todo o código e só mostra imagens e o vídeo pra você aprovar.</p></details>
-      <details><summary>Dá pra fazer o estádio do meu time?</summary><p>Dá, com o <b>Kit Definitivo</b>, que abre no 8º dia nos planos Kit AlexConstroe e Premium. Você fala qual é o estádio, o Claude pesquisa medidas e fotos e monta a obra. Só não vêm no kit o escudo e as marcas oficiais, que têm dono. Nas cenas, ele usa escudos e letreiros inventados.</p></details>
+      <details><summary>Dá pra fazer o estádio do meu time?</summary><p>Dá, nos planos <b>Kit AlexConstroe</b> e <b>Premium</b>. Você fala qual é o estádio, o Claude pesquisa medidas e fotos e monta a obra. Só não vêm no kit o escudo e as marcas oficiais, que têm dono. Nas cenas, ele usa escudos e letreiros inventados.</p></details>
       <details><summary>Quanto tempo leva um vídeo?</summary><p>O primeiro demora mais por causa da instalação. Depois, algumas horas do começo ao fim, a maior parte esperando o Claude trabalhar e o vídeo renderizar.</p></details>
       <details><summary>Funciona no Windows?</summary><p>Sim. O kit funciona no Windows e no Mac, e o Claude instala o que faltar no seu computador.</p></details>
       <details><summary>Como funcionam os 3 kits do bônus?</summary><p>Eles ficam na sua área de membros da Kiwify, com um vídeo mostrando cada um. Cada kit fica numa pasta separada e funciona igualzinho ao AlexConstroe.</p></details>
@@ -620,8 +623,8 @@ fbq('track', 'PageView');
       <details><summary>O que o Premium tem a mais?</summary><p>Um curso em vídeo e módulos pra crescer: música diferente em cada parte do vídeo, documentário de 20 a 30 minutos sobre o mundo do mar, cortes que transformam o vídeo longo em vários curtos, plano de postagem de 30 dias e a receita pra criar um kit seu pra outro canal.</p></details>
       <details><summary>Os vídeos são meus?</summary><p>Sim. Tudo que você criar com o kit é seu e pode ser postado e monetizado. O kit em si é de uso pessoal e não pode ser revendido.</p></details>
       <details><summary>Posso mudar o personagem?</summary><p>Pode. Use o Alex pronto, escolha outro, crie o seu do zero ou traga um personagem que você já tem. O Claude mostra como ficou pra você aprovar.</p></details>
-      <details><summary>Como recebo o kit?</summary><p>Em duas partes, na área de membros da Kiwify. Logo depois do pagamento chega o acesso por e-mail, com o <b>Kit Inicial</b>, que faz até 10 vídeos finais, e o guia em PDF. Nos planos <b>Kit AlexConstroe</b> e <b>Premium</b>, no 8º dia libera o <b>Kit Definitivo</b>, sem limite de vídeos, com os estádios e o vídeo longo. Você não paga nada a mais por ele.</p></details>
-      <details><summary>O que conta como 1 dos 10 vídeos?</summary><p>Só vídeo final de um projeto novo. Refazer o mesmo vídeo não gasta, e fotos de teste, prévias, capas e os exemplos são livres. No Kit AlexConstroe e no Premium, esse limite acaba no 8º dia.</p></details>
+      <details><summary>Como recebo o kit?</summary><p>Na área de membros da Kiwify. O acesso chega por e-mail logo depois do pagamento, com o kit, as aulas e o guia em PDF, e você já pode começar. Nos planos Kit AlexConstroe e Premium, os estádios, o vídeo longo e os vídeos sem limite liberam quando terminam os 7 dias de garantia.</p></details>
+      <details><summary>No Básico, o que conta como 1 dos 10 vídeos?</summary><p>Só vídeo final de um projeto novo. Refazer o mesmo vídeo não gasta, e fotos de teste, prévias, capas e os exemplos são livres.</p></details>
       <details><summary>Já comprei o kit. Preciso pagar pelo 2.0?</summary><p>Não. Quem já é cliente recebe o 2.0 sem pagar de novo, na mesma área de membros da Kiwify. Extraia em uma pasta nova: seus projetos antigos continuam funcionando na pasta antiga.</p></details>
     </div>
   </div>
@@ -631,7 +634,7 @@ fbq('track', 'PageView');
   <div class="wrap">
     <img src="img/alex-p.webp" width="120" height="120" alt="Alex">
     <h2>O Alex já está de capacete. <span style="color:var(--vermelho)">Bora construir?</span></h2>
-    <p>Comece por uma obra e peça pro Claude. Os estádios abrem no 8º dia, com o Kit Definitivo. Se não gostar do kit, você tem 7 dias de garantia.</p>
+    <p>Escolha a obra, peça pro Claude e veja ela subir. Se não gostar do kit, você tem 7 dias de garantia.</p>
     <a class="btn vermelho" href="#oferta">Quero meu kit agora</a>
   </div>
 </section>
@@ -655,11 +658,11 @@ const PLANOS = {
 // "texto" = incluído (✓) · "x:texto" = não vem (✕, riscado) · "bonus:texto" = destaque amarelo com 🎁
 const LISTAS = {
   basico: [
-    "<b>Kit Inicial: até 10 vídeos</b>",
+    "<b>Até 10 vídeos</b>",
     "Vídeos curtos de obra em corte, com o motor 3D novo",
     "O Alex pronto ou o seu personagem",
-    "Videoaula passo a passo e guia em PDF",
-    "x:Kit Definitivo (sem limite)",
+    "Aulas em vídeo e guia em PDF",
+    "x:Vídeos sem limite",
     "x:Vídeos de estádio",
     "x:Vídeo longo pro YouTube",
     "x:3 kits novos de bônus",
@@ -667,7 +670,7 @@ const LISTAS = {
   ],
   completo: [
     "<b>Tudo do Básico</b>",
-    "<b>Kit Definitivo, sem limite</b>, a partir do 8º dia",
+    "<b>Vídeos sem limite</b>",
     "Estádios com torcida, jogo, cobertura e cidade",
     "Vídeo longo de 8 a 15 min pro YouTube",
     "Fórmula + 40 ganchos prontos",
@@ -699,9 +702,9 @@ const PROMO = {
   de:  "2026-11-11T00:00:00-03:00",
   ate: "2026-11-11T23:59:59-03:00",
   planos: {
-    basico:   { preco: "R$ 27",  link: "https://pay.kiwify.com.br/OLR6ozj" },
-    completo: { preco: "R$ 47",  link: "https://pay.kiwify.com.br/UFMtjoX" },
-    premium:  { preco: "R$ 111", link: "https://pay.kiwify.com.br/MG24vtH" },
+    basico:   { preco: "R$ 27",  link: "" },
+    completo: { preco: "R$ 47",  link: "" },
+    premium:  { preco: "R$ 111", link: "" },
   },
 };
 // Link escondido (pro post do 11.11): alexconstroe.com.br/1111 abre o site com ?oferta=1111,
